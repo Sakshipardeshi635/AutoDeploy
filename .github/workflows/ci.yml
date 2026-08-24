@@ -56,8 +56,8 @@ jobs:
 
       - name: Tag Docker image
         run: |
-          docker tag autodeploy:ci ghcr.io/${{ github.repository_owner }}/autodeploy:latest
+          docker tag autodeploy:ci ghcr.io/sakshipardeshi635/autodeploy:latest
 
       - name: Push Docker image
         run: |
-          docker push ghcr.io/${{ github.repository_owner }}/autodeploy:latest
+          docker push ghcr.io/sakshipardeshi635/autodeploy:latest
